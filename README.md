@@ -11,7 +11,7 @@ app_port: 8000
 
 ## Visão Geral do Projeto
 
-Este projeto demonstra uma aplicação web minimalista e eficiente para classificação automática de e-mails e sugestão de respostas, utilizando o poder da Inteligência Artificial. Desenvolvido com Flask para o backend e uma interface web moderna com Bulma CSS e JavaScript no frontend, o **AutoAI** oferece uma solução prática para gerenciar o fluxo de mensagens, categorizando-as como 'Produtivas' ou 'Improdutivas' e fornecendo respostas contextuais.
+Este projeto demonstra uma aplicação web minimalista e eficiente para uma micro empresa local de contabilidade permitindo classificação automática de e-mails e sugestão de respostas, utilizando o poder da Inteligência Artificial. Desenvolvido com Flask para o backend e uma interface web moderna com Bulma CSS e JavaScript no frontend, o *AutoAI* oferece uma solução prática para gerenciar o fluxo de mensagens, categorizando-as como 'Produtivas' ou 'Improdutivas' e fornecendo respostas contextuais.
 
 O objetivo principal é otimizar a triagem de e-mails, permitindo que usuários ou equipes de suporte respondam de forma mais rápida e consistente, liberando tempo para tarefas de maior complexidade.
 
@@ -25,7 +25,7 @@ Uma prévia visual da aplicação em funcionamento:
 
 A versão de produção desta aplicação está hospedada no Hugging Face Spaces e pode ser acessada diretamente pelo link abaixo:
 
-**[➡️ Acessar a Aplicação Online](https://huggingface.co/spaces/FranciscoMatheus/autoai-email-classifier)**
+**[➡️ Acessar a Aplicação Online](https://huggingface.co/spaces/Marcos-01/autoai-email-classifier)**
 
 ## Funcionalidades Chave
 
@@ -83,7 +83,7 @@ Siga estes passos para configurar e executar a aplicação em sua máquina local
 
 1.  **Clone o repositório:**
     ```bash
-    git clone [https://huggingface.co/spaces/FranciscoMatheus/autoai-email-classifier](https://huggingface.co/spaces/FranciscoMatheus/autoai-email-classifier)
+    git clone [https://huggingface.co/spaces/Marcos-01/autoai-email-classifier](https://huggingface.co/spaces/Marcos-01/autoai-email-classifier)
     cd autoai-email-classifier
     ```
 
